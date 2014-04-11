@@ -9,3 +9,5 @@ Device name:GeForce GT 650M
 0.876583 max flow
 
 file differ but, max is identical !
+
+note: can only run this on the 10.9 version (compile natively, does not work on 10.7)
