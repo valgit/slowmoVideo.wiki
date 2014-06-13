@@ -8,3 +8,4 @@
 * OpenCL for optical flow  **(in progress)** : need to set GPU/CPU boolean
 * add some "output" presets
 
+* QT5 port and compilation **(branch portqt5 - compilation & run under linux OK - in progress)**
