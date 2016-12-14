@@ -9,3 +9,13 @@
 * add some "output" presets
 
 ~~* QT5 port and compilation **(branch portqt5 - compilation & run under linux OK - in progress)**~~
+
+* add more option to debug window
+* correct frame/frame rate/time & add a info window ?
+* maybe use [Frame Accurate Seeking Extension](https://github.com/lbrandy/ffmpeg-fas)
+Features:
+1) Simplified interface for video processing 
+2) Frame-accurate seeking using a seek-table
+3) Online creation of a seek-table through normal decoding
+4) Saving and loading of seek-tables
+
