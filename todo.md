@@ -19,3 +19,16 @@ Features:
 3) Online creation of a seek-table through normal decoding
 4) Saving and loading of seek-tables
 
+**optical flow / cache**
+    table de hash (ex: 10)
+
+    frame % 10 = index
+    si h[index] != frame :
+       'update
+       delete get name, old frame
+       get name, save new frame
+       h[index] = frame
+    fin
+    return frame file
+
+check ?
